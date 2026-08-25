@@ -1,0 +1,6 @@
+{
+  "name": "LifeSpeech AI (라이프스피치 AI)",
+  "description": "강민정 소장의 사람 중심 스피치 교육 방법론 기반 5대 역량 통합 AI 커뮤니케이션 코칭 서비스",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
